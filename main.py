@@ -12,6 +12,7 @@ explaining the joke. Yellowing and holiday absences were cut:
 they are the details most entries will reach for, and the
 brief rewards sidestepping the obvious. One line, 143 chars,
 inside the 1-200 gate, with the laugh saved for the last word.
+Second revision: kept management, not owner, for the form voice.
 """
 
 import os
